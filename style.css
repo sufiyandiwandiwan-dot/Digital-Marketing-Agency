@@ -1,0 +1,202 @@
+/* ------ GLOBAL ------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f8f8ff;
+  color: #333;
+}
+
+/* ------ NAVBAR ------ */
+nav {
+  background: white;
+  padding: 18px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  animation: fadeNav 1.2s ease;
+}
+
+nav .logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #4b47ff;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  transition: .3s;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  color: #4b47ff;
+}
+
+/* ------ HERO ------ */
+.hero {
+  padding: 100px 60px;
+  text-align: center;
+
+  color: white;
+  background: linear-gradient(120deg, #6a5af9, #00d4ff, #ff6f91);
+  background-size: 400% 400%;
+  animation: bgAnimation 15s ease infinite;
+  color: #fff;
+  background: linear-gradient(150deg, #f0e6ff, #ffe7e7, #e1f2ff);
+  animation: fadeIn 1.2s ease;
+
+}
+    
+.z{
+  color: black;
+
+}
+.x{
+   animation: float 3s infinite ease-in-out;
+   color: blue;
+
+}
+
+@keyframes float {
+      0%,100% { transform: translateY(0);} 50% { transform: translateY(-12px);} }
+
+.hero h1 {
+  font-size: 46px;
+  
+}
+.p{
+  color: blue;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+.btn {
+  background: white;
+  padding: 12px 22px;
+  border-radius: 6px;
+  color: #4b47ff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.btn:hover {
+  opacity: .8;
+}
+
+/* ------ GRID CARDS ------ */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  margin: 40px auto;
+  gap: 25px;
+  width: 90%;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* ------ ANIMATED STATS ------ */
+.stats {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  gap: 50px;
+  padding: 40px;
+}
+
+.stat-box {
+  font-size: 28px;
+  font-weight: bold;
+  color: #4b47ff;
+}
+
+.stat-box p {
+  color: black;
+  font-size: 16px;
+  margin-top: 6px;
+}
+
+/* ------ FOOTER ------ */
+footer {
+  margin-top: 50px;
+  background: #222;
+  padding: 25px;
+  color: white;
+  text-align: center;
+  opacity: .9;
+}
+
+/* ------ MODAL ------ */
+.modal-bg {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  background: white;
+  padding: 25px;
+  width: 350px;
+  border-radius: 10px;
+}
+
+.modal input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  margin: 10px 0;
+}
+
+.modal button {
+  width: 100%;
+  background: #4b47ff;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+}
+
+.close-modal {
+  float: right;
+  cursor: pointer;
+  font-size: 20px;
+  margin-top: -10px;
+}
+
+
